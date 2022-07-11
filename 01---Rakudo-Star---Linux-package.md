@@ -1,4 +1,4 @@
-# 01 - The Linux Star package is build with the RSTAR Bash-based utility
+# The Linux Star package is build with the RSTAR Bash-based utility
 
 ## Quickstart
 
