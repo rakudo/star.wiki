@@ -1,4 +1,16 @@
 # New modules?! 
+
 ## App::Mi6
 * https://github.com/skaji/mi6 and/or
 * https://modules.raku.org/dist/App::Mi6:cpan:SKAJI/lib/App/Mi6.rakumod
+
+On Windows it has to be installed with:
+`zef install App::Mi6 --force-test`
+
+## FEZ
+* https://github.com/tony-o/raku-fez and/or
+* https://raku.land/zef:tony-o/fez
+
+## 
+* https://github.com/rawleyfowler/Humming-Bird and/or
+* https://raku.land/zef:rawleyfowler/Humming-Bird
