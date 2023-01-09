@@ -14,3 +14,6 @@ On Windows it has to be installed with:
 ## Humming::Bird
 * https://github.com/rawleyfowler/Humming-Bird and/or
 * https://raku.land/zef:rawleyfowler/Humming-Bird
+
+## CLI::Graphing::BarChart
+* https://github.com/masukomi/CLI-Graphing-BarChart
