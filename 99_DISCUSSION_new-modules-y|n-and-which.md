@@ -11,6 +11,6 @@ On Windows it has to be installed with:
 * https://github.com/tony-o/raku-fez and/or
 * https://raku.land/zef:tony-o/fez
 
-## 
+## Humming::Bird
 * https://github.com/rawleyfowler/Humming-Bird and/or
 * https://raku.land/zef:rawleyfowler/Humming-Bird
