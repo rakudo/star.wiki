@@ -1,4 +1,8 @@
-# New modules?! 
+# New modules?!
+
+## App::Rak::Complete
+* https://github.com/lizmat/App-Rak-Complete
+* https://raku.land/zef:lizmat/App::Rak
 
 ## App::Mi6
 * https://github.com/skaji/mi6 and/or
