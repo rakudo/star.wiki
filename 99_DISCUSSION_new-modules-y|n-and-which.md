@@ -25,3 +25,7 @@ On Windows it has to be installed with:
 
 ## CLI::Graphing::BarChart
 * https://github.com/masukomi/CLI-Graphing-BarChart
+
+## App::Crag
+* https://github.com/librasteve/raku-App-Crag
+  * https://cragcli.info/
